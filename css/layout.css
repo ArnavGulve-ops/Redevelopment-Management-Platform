@@ -1,0 +1,60 @@
+
+/* Main layout foundation */
+
+.container {
+    width: min(100% - 48px, 1440px);
+    margin-inline: auto;
+}
+
+.page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.page-content {
+    width: 100%;
+    padding: var(--space-6);
+}
+
+.section {
+    margin-bottom: var(--space-7);
+}
+
+/* Flexible layouts */
+
+.flex {
+    display: flex;
+}
+
+.flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.grid {
+    display: grid;
+    gap: var(--space-5);
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .container {
+        width: min(100% - 32px, 100%);
+    }
+
+    .page-content {
+        padding: var(--space-4);
+    }
+
+    .section {
+        margin-bottom: var(--space-5);
+    }
+}
